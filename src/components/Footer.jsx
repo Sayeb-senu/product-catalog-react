@@ -1,0 +1,3 @@
+import { ShoppingBag, Heart } from 'lucide-react';
+import { Link } from 'react-router-dom';
+export default function Footer(){return <footer className="footer"><div className="container footer-inner"><Link to="/" className="brand footer-brand"><span className="brand-icon"><ShoppingBag size={18}/></span>productly<span className="brand-dot">.</span></Link><p>Discover little things that make every day better.</p><span>Made with <Heart size={13} fill="currentColor"/> using React & DummyJSON</span></div></footer>;}
