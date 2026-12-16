@@ -1,0 +1,1 @@
+export default function Skeleton() { return <div className="product-grid">{Array.from({length:8},(_,i)=><div className="product-card skeleton-card" key={i}><div className="skeleton skeleton-image"/><div className="skeleton-line skeleton-short"/><div className="skeleton-line"/><div className="skeleton-line skeleton-price"/></div>)}</div>; }
