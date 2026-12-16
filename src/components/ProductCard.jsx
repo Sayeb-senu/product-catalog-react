@@ -1,0 +1,3 @@
+import { ArrowUpRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
+export default function ProductCard({ product }) { return <Link to={`/product/${product.id}`} className="product-card"><div className="product-image-wrap"><img src={product.thumbnail || product.images?.[0]} alt={product.title} loading="lazy"/><span className="product-category">{product.category}</span><span className="card-arrow"><ArrowUpRight size={17}/></span></div><div className="product-info"><h3>{product.title}</h3><div className="product-meta"><span className="product-price">${product.price?.toFixed(2)}</span><span className="product-rating">★ {product.rating ?? 'New'}</span></div></div></Link>; }
